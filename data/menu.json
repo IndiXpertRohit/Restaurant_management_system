@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "daal",
+        "price": 25.0
+    },
+    {
+        "id": 2,
+        "name": "roti",
+        "price": 25.0
+    },
+    {
+        "id": 3,
+        "name": "rice",
+        "price": 25.0
+    }
+]
