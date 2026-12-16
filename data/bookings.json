@@ -1,12 +1,1 @@
-[
-    {
-        "booking_id": 1,
-        "customer_name": "Rohit Kumar",
-        "phone": "9661533650",
-        "date": "2026-12-16",
-        "time": "05:00",
-        "guests": 2,
-        "table_number": 1,
-        "status": "Cancelled"
-    }
-]
+[]
